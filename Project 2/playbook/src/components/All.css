@@ -1,0 +1,172 @@
+.background{
+    background-image: url("https://i.pinimg.com/1200x/bb/ee/2a/bbee2a0e2629d4667c37c9a02e1b2b3d.jpg");
+    background-image: cover;
+    height: 20vh;
+    padding-left: 10px;
+}
+.background11{
+    padding-left: 10px;
+}
+.background12{
+    padding-top: 20px;
+    padding-left: 20px;
+}
+.Navbar{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+
+}
+.Product{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding-top: 35px;
+}
+.button{
+   padding-top: 35px; 
+   border-radius: 20px;
+}
+.main-navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.Rudy{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    
+}
+.blue{
+    color: rgba(1, 72, 171, 0.913);
+    font-style: bold;
+}
+.All{
+    font-size: 45px;
+    font-style: oblique;
+    font-weight: 400;
+}
+.btn11{
+    background-color: crimson;
+    border-radius: 10px;
+    border: 2px black solid;
+    color: aliceblue;
+     padding: 20px
+}
+.btn11:hover{
+    box-shadow: 5px 5px 10px rgb(68, 68, 69);
+
+}
+.btn12{
+    
+    border-radius: 10px;
+    border: 2px black solid;
+    padding: 20px;
+} 
+.btn12:hover{
+     box-shadow: 5px 5px 10px rgb(79, 80, 81);
+}
+.BTN{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.btn13{
+    
+    border-radius: 10px;
+    border: 2px black solid;
+    background-color: white;
+    padding: 10px;
+    
+
+}
+.Getstarted{
+    padding-top: 30px;
+}
+.btn13:hover{
+     box-shadow: 5px 5px 10px rgb(78, 78, 79);
+}
+
+
+
+
+    
+
+
+
+
+.QR{
+    height: 200px;
+    width: 200px;
+    padding: 30px;
+
+}
+.QR1{
+    height: 50px;
+    width: 50px;
+    padding: 30px; 
+}
+.social{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.QR11{
+    height: 45px;
+    width: 45px;
+    padding-top: 35px; 
+}
+.Contact{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.Us{
+    padding-left: 50px;
+}
+.main-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 450px;
+    width: 350px;
+    border-radius: 20px;
+    margin-top: 30px;
+    display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(111, 198, 198);
+
+}
+.box:hover{
+    box-shadow: 10px 10px 10px rgb(54, 53, 53);
+}
+.box1{
+     display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.submit{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+}
+.submit:hover{
+    box-shadow: 10px 10px 10px rgb(54, 53, 53);
+}
+
+
+
